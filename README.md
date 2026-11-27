@@ -1,5 +1,5 @@
 # 🌿 Farm to Plate — Blockchain Agriculture Supply Chain
-DEMO VIDEO -->https://youtu.be/3rfyHdxLbVE
+DEMO VIDEO -->https://youtu.be/xW2r43RqOvw
 > Farm to Plate is a full-stack agricultural traceability platform that connects farmers, purchasers, admins, and consumers through batch provenance, organic verification, QR-based trace viewers, and AI/ML insights.
 
 ![Tech Stack](https://img.shields.io/badge/stack-React%20%7C%20Node.js%20%7C%20MongoDB%20%7C%20FastAPI-brightgreen)
